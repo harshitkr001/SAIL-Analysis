@@ -1,0 +1,26 @@
+Parameter,Value,Notes
+Current Share Price (Rs),155.0,Approximate market price
+Shares Outstanding (Crore),413.05,Paid-up equity shares (FV Rs 10)
+Market Cap (Rs Crore),64023,Price x Shares Outstanding
+Total Debt FY25 (Rs Crore),31928,Consolidated borrowings
+WACC (%),10.5%,Assumed blended cost of capital
+Terminal Growth Rate (%),3.5%,Long-term nominal steel demand growth
+
+Projection (Rs Crore),FY26E,FY27E,FY28E,FY29E,FY30E
+Revenue Growth Rate (%),5.0%,5.5%,6.0%,5.5%,5.0%
+Projected Revenue,116352,122751,130116,137272,144136
+EBITDA Margin (%),11.5%,12.0%,12.5%,12.5%,12.5%
+Projected EBITDA,13380,14730,16265,17159,18017
+Estimated Free Cash Flow (FCF),3500,4500,5600,6400,7200
+Discount Factor (10.5%),0.905,0.819,0.741,0.671,0.607
+Present Value of FCF,3167,3685,4151,4292,4371
+
+DCF Valuation Summary (Rs Crore),Amount
+Sum of PV of Projected FCF (FY26E-FY30E),19666
+Terminal Value (FY30E FCF x (1+g)/(WACC-g)),106457
+Present Value of Terminal Value,64621
+Enterprise Value (EV),84287
+Less: Total Debt (FY25),31928
+Implied Equity Value,52359
+Implied Value per Share (Rs),126.76
+Upside / (Downside) vs Rs 155,-18.2%
