@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 360" width="820" height="360" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="820" height="360" fill="#0f172a" rx="12"/>
+  <text x="40" y="42" fill="#f8fafc" font-size="20" font-weight="700">SAIL — Valuation Summary &amp; Peer ROE Comparison</text>
+  <text x="40" y="64" fill="#94a3b8" font-size="13">Base-Case DCF vs Current Price (Left) | Return on Equity vs Indian Steel Peers (Right)</text>
+
+  <!-- Left Panel: DCF vs CMP -->
+  <rect x="35" y="88" width="355" height="232" fill="#1e293b" rx="10"/>
+  <text x="58" y="118" fill="#e2e8f0" font-size="14" font-weight="600">Implied Value vs Current Price (₹/Share)</text>
+
+  <text x="60" y="172" fill="#cbd5e1" font-size="12">Current Price (CMP)</text>
+  <rect x="60" y="182" width="260" height="28" fill="#38bdf8" rx="5"/>
+  <text x="330" y="201" fill="#f8fafc" font-size="13" font-weight="700">₹155</text>
+
+  <text x="60" y="238" fill="#cbd5e1" font-size="12">DCF Fair Value (Base Case)</text>
+  <rect x="60" y="248" width="213" height="28" fill="#f59e0b" rx="5"/>
+  <text x="283" y="267" fill="#fde68a" font-size="13" font-weight="700">₹127</text>
+
+  <rect x="60" y="288" width="160" height="22" fill="#334155" rx="4"/>
+  <text x="140" y="303" fill="#fbbf24" font-size="11" font-weight="700" text-anchor="middle">RATING: HOLD (-18.2%)</text>
+
+  <!-- Right Panel: Peer ROE Comparison -->
+  <rect x="420" y="88" width="365" height="232" fill="#1e293b" rx="10"/>
+  <text x="444" y="118" fill="#e2e8f0" font-size="14" font-weight="600">Return on Equity — ROE (%) Comparison</text>
+
+  <text x="444" y="160" fill="#cbd5e1" font-size="12">JSW Steel</text>
+  <rect x="545" y="146" width="190" height="20" fill="#34d399" rx="4"/>
+  <text x="742" y="161" fill="#a7f3d0" font-size="12" font-weight="600">15.2%</text>
+
+  <text x="444" y="198" fill="#cbd5e1" font-size="12">Tata Steel</text>
+  <rect x="545" y="184" width="144" height="20" fill="#38bdf8" rx="4"/>
+  <text x="696" y="199" fill="#bae6fd" font-size="12" font-weight="600">11.5%</text>
+
+  <text x="444" y="236" fill="#cbd5e1" font-size="12">JSPL</text>
+  <rect x="545" y="222" width="89" height="20" fill="#818cf8" rx="4"/>
+  <text x="641" y="237" fill="#c7d2fe" font-size="12" font-weight="600">7.1%</text>
+
+  <text x="444" y="274" fill="#f8fafc" font-size="12" font-weight="700">SAIL</text>
+  <rect x="545" y="260" width="81" height="20" fill="#f59e0b" rx="4"/>
+  <text x="633" y="275" fill="#fde68a" font-size="12" font-weight="700">6.5%</text>
+
+  <text x="410" y="344" fill="#64748b" font-size="11" text-anchor="middle">WACC: 10.5% | Terminal Growth: 3.5% | TTM Peer Comparison</text>
+</svg>
